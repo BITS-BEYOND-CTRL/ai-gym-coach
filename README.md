@@ -1,5 +1,7 @@
 # AI Gym <em>Coach</em>
 
+> 🌐 **Live website:** [https://bits-beyond-ctrl.github.io/ai-gym-coach/](https://bits-beyond-ctrl.github.io/ai-gym-coach/) — quick look, no install needed.
+
 Progressive overload, streaks and smart next-weight suggestions for daily training.
 
 Built by **Nilesh Bugalia**. Private by design: data stays in your browser (localStorage), no account, no tracking.
